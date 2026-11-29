@@ -3,7 +3,7 @@
   "lang": "vi",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/vi/repo",
-  "last_run": "2026-11-29T03:49:28.917160Z",
+  "last_run": "2026-11-29T04:32:46.600183Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -234012,7 +234012,7 @@
     },
     "content/en/practice/kvant/math/2.md": {
       "source_hash": "sha256:ed5e16d73c83f2230068ec5689a4277480b2bc03f5913de0a54dc70b98e706cc",
-      "translated_at": "2026-11-29T03:35:00.567460Z",
+      "translated_at": "2026-11-29T04:16:17.697227Z",
       "dest_path": "content/practice/kvant/math/2.md",
       "status": "done",
       "tokens_used": 0,
@@ -234020,7 +234020,7 @@
     },
     "content/en/practice/kvant/math/20.md": {
       "source_hash": "sha256:22df5d4e79ee39b8f85f9024ff376f83160542d90584e8bd61c6b2d14e35061b",
-      "translated_at": "2026-11-29T03:36:14.139581Z",
+      "translated_at": "2026-11-29T04:17:35.135117Z",
       "dest_path": "content/practice/kvant/math/20.md",
       "status": "done",
       "tokens_used": 0,
@@ -234028,7 +234028,7 @@
     },
     "content/en/practice/kvant/math/200.md": {
       "source_hash": "sha256:00cf44bf6aed0e3dc3dc4674a5e5dedeb6210b9542ddbca0b063362d61a6cf07",
-      "translated_at": "2026-11-29T03:38:23.961372Z",
+      "translated_at": "2026-11-29T04:20:00.728222Z",
       "dest_path": "content/practice/kvant/math/200.md",
       "status": "done",
       "tokens_used": 0,
@@ -234036,7 +234036,7 @@
     },
     "content/en/practice/kvant/math/201.md": {
       "source_hash": "sha256:97f029e44083670cb6ecb1c95d1c8f99ce71689a13f9458e787c89e6c2215792",
-      "translated_at": "2026-11-29T03:39:48.049622Z",
+      "translated_at": "2026-11-29T04:21:39.977931Z",
       "dest_path": "content/practice/kvant/math/201.md",
       "status": "done",
       "tokens_used": 0,
@@ -234044,7 +234044,7 @@
     },
     "content/en/practice/kvant/math/202.md": {
       "source_hash": "sha256:a16f329ce7ed13cfe91959b1311f3e5e6454707d055f0a95eec558f9c2ca838a",
-      "translated_at": "2026-11-29T03:41:38.390545Z",
+      "translated_at": "2026-11-29T04:24:06.752644Z",
       "dest_path": "content/practice/kvant/math/202.md",
       "status": "done",
       "tokens_used": 0,
@@ -234052,7 +234052,7 @@
     },
     "content/en/practice/kvant/math/203.md": {
       "source_hash": "sha256:cee97f9c894a7d067f0d9c0965aa9ae26afb5243b55e131eb416d1f7ff3c77db",
-      "translated_at": "2026-11-29T03:43:36.207980Z",
+      "translated_at": "2026-11-29T04:26:24.074131Z",
       "dest_path": "content/practice/kvant/math/203.md",
       "status": "done",
       "tokens_used": 0,
@@ -234060,7 +234060,7 @@
     },
     "content/en/practice/kvant/math/204.md": {
       "source_hash": "sha256:bb7446fe289bd4e294e4bdb4feee1867c67fd1489e88219738b37ea698e705af",
-      "translated_at": "2026-11-29T03:45:15.042030Z",
+      "translated_at": "2026-11-29T04:28:09.293804Z",
       "dest_path": "content/practice/kvant/math/204.md",
       "status": "done",
       "tokens_used": 0,
@@ -234068,7 +234068,7 @@
     },
     "content/en/practice/kvant/math/205.md": {
       "source_hash": "sha256:3e117f8d1abbf1d2aa7963fc39b9156fc5c5d720f7f90b1fa71f7e787dd5b304",
-      "translated_at": "2026-11-29T03:46:42.713764Z",
+      "translated_at": "2026-11-29T04:29:46.229971Z",
       "dest_path": "content/practice/kvant/math/205.md",
       "status": "done",
       "tokens_used": 0,
@@ -234076,7 +234076,7 @@
     },
     "content/en/practice/kvant/math/206.md": {
       "source_hash": "sha256:6e3ff0205314c7271a18681736129f745c92fc846b3a3b92b2b668fbc98f2517",
-      "translated_at": "2026-11-29T03:48:04.011777Z",
+      "translated_at": "2026-11-29T04:31:09.803057Z",
       "dest_path": "content/practice/kvant/math/206.md",
       "status": "done",
       "tokens_used": 0,
@@ -234084,7 +234084,7 @@
     },
     "content/en/practice/kvant/math/207.md": {
       "source_hash": "sha256:fe11fbf57f28df4e8719edab5e0c7f710237866c51d20bdbdeff3046cc4f0f32",
-      "translated_at": "2026-11-29T03:49:28.917136Z",
+      "translated_at": "2026-11-29T04:32:46.600158Z",
       "dest_path": "content/practice/kvant/math/207.md",
       "status": "done",
       "tokens_used": 0,
