@@ -3,7 +3,7 @@
   "lang": "vi",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/vi/repo",
-  "last_run": "2026-11-30T13:26:35.381860Z",
+  "last_run": "2026-11-30T13:55:19.115447Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -237846,6 +237846,86 @@
       "source_hash": "sha256:04db5d2eb98029d118f29ef4854b09e42e8820222de12db1e90f56efdddc67dc",
       "translated_at": "2026-11-30T13:26:35.381839Z",
       "dest_path": "content/practice/kvant/math/594.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/math/595.md": {
+      "source_hash": "sha256:546dbce8bcfec5a4fe6c6ab96bacac3827e13a24cc397706d2c1b65dd4af19a1",
+      "translated_at": "2026-11-30T13:39:45.974421Z",
+      "dest_path": "content/practice/kvant/math/595.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/math/596.md": {
+      "source_hash": "sha256:8285f7b904dd6b3a15dac4bc01cc6fd448242aeb8a82702e1ad2208a2bac94b0",
+      "translated_at": "2026-11-30T13:42:49.877118Z",
+      "dest_path": "content/practice/kvant/math/596.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/math/597.md": {
+      "source_hash": "sha256:69c6b8e1dd16c599e0ad834bc218db2770e02b7b767ff4c1ff5c8cf9a8e4919a",
+      "translated_at": "2026-11-30T13:44:22.884236Z",
+      "dest_path": "content/practice/kvant/math/597.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/math/598.md": {
+      "source_hash": "sha256:e9c0aecd5f40181b031b24ff89ddc6e2a989d3de009630303a32fe34354701cb",
+      "translated_at": "2026-11-30T13:44:26.547804Z",
+      "dest_path": "content/practice/kvant/math/598.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/math/599.md": {
+      "source_hash": "sha256:a919dbfb163fcf789d8376c37036714bdb835ea11f158afabdd36a70b9662e84",
+      "translated_at": "2026-11-30T13:45:53.651726Z",
+      "dest_path": "content/practice/kvant/math/599.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/math/6.md": {
+      "source_hash": "sha256:6d4caadaa8fa0aa9b1ae4897449c9e38f2637fdbd6f25032e748b30d0332cbfd",
+      "translated_at": "2026-11-30T13:47:07.074882Z",
+      "dest_path": "content/practice/kvant/math/6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/math/60.md": {
+      "source_hash": "sha256:29319e86f0340d5160bc788ae1a1a7e66232e823b2d76597cb2d590dc9919be6",
+      "translated_at": "2026-11-30T13:49:36.217741Z",
+      "dest_path": "content/practice/kvant/math/60.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/math/600.md": {
+      "source_hash": "sha256:57377b52520a8767422e781066fdcfd6ccaefb2652c9f9d5f0a52dd0db607555",
+      "translated_at": "2026-11-30T13:51:49.152194Z",
+      "dest_path": "content/practice/kvant/math/600.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/math/601.md": {
+      "source_hash": "sha256:691a461a540c505c92912f597b46973b971a87ccae4790b7e89bf921972a3f1f",
+      "translated_at": "2026-11-30T13:53:29.087019Z",
+      "dest_path": "content/practice/kvant/math/601.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/math/602.md": {
+      "source_hash": "sha256:1a5fe22e89fe396a6a222685226f5702e7872bace6bf26854d7945fd24264405",
+      "translated_at": "2026-11-30T13:55:19.115415Z",
+      "dest_path": "content/practice/kvant/math/602.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
