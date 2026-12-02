@@ -1,66 +1,6 @@
 {
   "pending": [
     {
-      "source_path": "content/en/practice/kvant/physics/1975/318.md",
-      "priority": 20,
-      "added_at": "2026-06-10T18:01:39.740966Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/kvant/physics/1975/319.md",
-      "priority": 20,
-      "added_at": "2026-06-10T18:01:39.741024Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/kvant/physics/1975/324.md",
-      "priority": 20,
-      "added_at": "2026-06-10T18:01:39.741074Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/kvant/physics/1977/471.md",
-      "priority": 20,
-      "added_at": "2026-06-10T18:01:39.741124Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/kvant/physics/198.md",
-      "priority": 20,
-      "added_at": "2026-06-23T17:36:20.802119Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/kvant/physics/199.md",
-      "priority": 20,
-      "added_at": "2026-06-23T17:36:20.802169Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/kvant/physics/2.md",
-      "priority": 20,
-      "added_at": "2026-06-23T17:36:20.802210Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/kvant/physics/20.md",
-      "priority": 20,
-      "added_at": "2026-06-23T17:36:20.802254Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/kvant/physics/201.md",
-      "priority": 20,
-      "added_at": "2026-06-23T17:36:20.802292Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/kvant/physics/21.md",
-      "priority": 20,
-      "added_at": "2026-06-23T17:36:20.802333Z",
-      "retries": 0
-    },
-    {
       "source_path": "content/en/practice/kvant/physics/22.md",
       "priority": 20,
       "added_at": "2026-06-23T17:36:20.802375Z",
