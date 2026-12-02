@@ -3,7 +3,7 @@
   "lang": "vi",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/vi/repo",
-  "last_run": "2026-12-02T21:52:12.129317Z",
+  "last_run": "2026-12-02T22:29:43.242646Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -245366,6 +245366,86 @@
       "source_hash": "sha256:6255af2fe386ce53847912b1cfae8b71665251a653ede04cce887dfc5e48aa50",
       "translated_at": "2026-12-02T21:52:12.129215Z",
       "dest_path": "content/practice/leetcode/03xx/300.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/03xx/301.md": {
+      "source_hash": "sha256:ffe13c4817274e227c1377b21898f4028fb6d2c848dc511aa026ad4a532a8805",
+      "translated_at": "2026-12-02T22:16:54.809099Z",
+      "dest_path": "content/practice/leetcode/03xx/301.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/03xx/302.md": {
+      "source_hash": "sha256:e6bae9869b68ac37ef48e84363b0061e3d17c7455a1d67be17636d2a243d0a0c",
+      "translated_at": "2026-12-02T22:18:41.748682Z",
+      "dest_path": "content/practice/leetcode/03xx/302.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/03xx/303.md": {
+      "source_hash": "sha256:c43df7ecfeb2bf993289f1ffe9002ff50fbd96ca7e165e5de6891a1e6bfcec99",
+      "translated_at": "2026-12-02T22:20:14.636668Z",
+      "dest_path": "content/practice/leetcode/03xx/303.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/03xx/304.md": {
+      "source_hash": "sha256:ddeffd3b343ce42b5cb7aac8db0ef407747cb20df89a0cc8a22e7ac90a79190b",
+      "translated_at": "2026-12-02T22:21:23.496389Z",
+      "dest_path": "content/practice/leetcode/03xx/304.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/03xx/305.md": {
+      "source_hash": "sha256:1229eb9c03408d201c3f87e37043d7feef433891aa21a336945d78900b2a6efd",
+      "translated_at": "2026-12-02T22:22:50.601542Z",
+      "dest_path": "content/practice/leetcode/03xx/305.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/03xx/306.md": {
+      "source_hash": "sha256:510fa14e37b038265b7a34cdd0435deb26bdab7aa3b492ab62cbc37cdeed17ea",
+      "translated_at": "2026-12-02T22:24:22.296871Z",
+      "dest_path": "content/practice/leetcode/03xx/306.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/03xx/307.md": {
+      "source_hash": "sha256:67127396cc24fe8f2a1f6646e40bb658eb5b1ad81885e2cdbd6217515847013a",
+      "translated_at": "2026-12-02T22:25:53.158183Z",
+      "dest_path": "content/practice/leetcode/03xx/307.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/03xx/308.md": {
+      "source_hash": "sha256:22050d9e2107c4080c5212f2bc9c35038bae0163f111f4c878e4e5b315297158",
+      "translated_at": "2026-12-02T22:27:03.000459Z",
+      "dest_path": "content/practice/leetcode/03xx/308.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/03xx/309.md": {
+      "source_hash": "sha256:5ec80710d53ed8b36155a30af2b5543e71b66ba247f0a7dd20f805f55bdd8976",
+      "translated_at": "2026-12-02T22:28:26.905590Z",
+      "dest_path": "content/practice/leetcode/03xx/309.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/03xx/310.md": {
+      "source_hash": "sha256:bdfb9271ce6585e2ab7bddab696d09b0331683acfa6c743ee0c368726bdac79c",
+      "translated_at": "2026-12-02T22:29:43.242618Z",
+      "dest_path": "content/practice/leetcode/03xx/310.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
