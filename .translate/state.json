@@ -3,7 +3,7 @@
   "lang": "vi",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/vi/repo",
-  "last_run": "2026-12-02T01:59:17.702065Z",
+  "last_run": "2026-12-02T02:31:28.653241Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -242246,6 +242246,86 @@
       "source_hash": "sha256:f4b7ddb4364943bf4bedb574de0081b0c30cea978acb1ca8af4697772d293313",
       "translated_at": "2026-12-02T01:59:17.702043Z",
       "dest_path": "content/practice/kvant/physics/1971/77.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/1971/85.md": {
+      "source_hash": "sha256:79c7709dada27b7834b7768a4735a6c2aa501cbfece62c2655c200b12de86ee1",
+      "translated_at": "2026-12-02T02:24:19.490975Z",
+      "dest_path": "content/practice/kvant/physics/1971/85.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/1972/137.md": {
+      "source_hash": "sha256:523067762e7578c93b1c36af385198c7055dd010650cf7347101f4cb612a428b",
+      "translated_at": "2026-12-02T02:25:02.554608Z",
+      "dest_path": "content/practice/kvant/physics/1972/137.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/1972/139.md": {
+      "source_hash": "sha256:57430da8ae9fd6551d9091939c22332dfbf7688b61a117ba217a15b5e520016f",
+      "translated_at": "2026-12-02T02:25:51.247025Z",
+      "dest_path": "content/practice/kvant/physics/1972/139.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/1972/154.md": {
+      "source_hash": "sha256:f9a4e9444dc74c390fe0653c559e069ee43c4e344426fc187d4214b4fe2de26f",
+      "translated_at": "2026-12-02T02:26:44.990058Z",
+      "dest_path": "content/practice/kvant/physics/1972/154.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/1972/166.md": {
+      "source_hash": "sha256:4015409a054910b2d39c7a1a2deeb027db30ecf785119a746bdb194a420193b7",
+      "translated_at": "2026-12-02T02:27:32.012408Z",
+      "dest_path": "content/practice/kvant/physics/1972/166.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/1972/170.md": {
+      "source_hash": "sha256:b10190f4fdbeb7a4d91321c4d83d80f098fb23b1b759e881dbf05ec30abd3931",
+      "translated_at": "2026-12-02T02:28:20.391735Z",
+      "dest_path": "content/practice/kvant/physics/1972/170.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/1972/171.md": {
+      "source_hash": "sha256:fd9553859b63e6c646bd79849adc2c05a772c05ddcef6b8f76b4a28e40df4787",
+      "translated_at": "2026-12-02T02:29:09.461660Z",
+      "dest_path": "content/practice/kvant/physics/1972/171.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/1972/172.md": {
+      "source_hash": "sha256:034901417a985c5890733f228229b6880da4d5416d201df613b3ae2584a33b39",
+      "translated_at": "2026-12-02T02:30:08.110833Z",
+      "dest_path": "content/practice/kvant/physics/1972/172.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/1972/173.md": {
+      "source_hash": "sha256:e9313a23793166552b9d60387168e5f76a362f71b49ffa48c7da8fc9663e42ff",
+      "translated_at": "2026-12-02T02:30:55.248985Z",
+      "dest_path": "content/practice/kvant/physics/1972/173.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/kvant/physics/1972/174.md": {
+      "source_hash": "sha256:8e7fa6988263be40761a84a9980e4762b1dbe1c02954807c5ea8483030bdde9d",
+      "translated_at": "2026-12-02T02:31:28.653219Z",
+      "dest_path": "content/practice/kvant/physics/1972/174.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
