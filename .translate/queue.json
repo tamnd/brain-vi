@@ -1,66 +1,6 @@
 {
   "pending": [
     {
-      "source_path": "content/en/practice/leetcode/04xx/401.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.104976Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/leetcode/04xx/402.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.105015Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/leetcode/04xx/403.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.105055Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/leetcode/04xx/404.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.105092Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/leetcode/04xx/405.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.105126Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/leetcode/04xx/406.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.105162Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/leetcode/04xx/407.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.105205Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/leetcode/04xx/408.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.105242Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/leetcode/04xx/409.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.105276Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/leetcode/04xx/410.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.105315Z",
-      "retries": 0
-    },
-    {
       "source_path": "content/en/practice/leetcode/04xx/411.md",
       "priority": 20,
       "added_at": "2026-06-01T12:15:01.105355Z",
