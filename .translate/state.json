@@ -3,7 +3,7 @@
   "lang": "vi",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/vi/repo",
-  "last_run": "2026-12-12T01:33:02.401750Z",
+  "last_run": "2026-12-12T01:56:45.664725Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -278246,6 +278246,86 @@
       "source_hash": "sha256:cf9ac3619f34df8dca6f4ab8becc80e06fef5b058cfbd7b055129c2440a03e2d",
       "translated_at": "2026-12-12T01:33:02.401725Z",
       "dest_path": "content/practice/leetcode/old/04/0475.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/old/04/0476.md": {
+      "source_hash": "sha256:3b0c1219b5cb6ad42c33d4ae752b95aa4adc0f56b70f39c7c0a185b32e91144c",
+      "translated_at": "2026-12-12T01:44:23.028336Z",
+      "dest_path": "content/practice/leetcode/old/04/0476.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/old/04/0477.md": {
+      "source_hash": "sha256:b0d45fc82106d8484fd03040b16147de7b586c26809c6a3d8bc50b6412850cc9",
+      "translated_at": "2026-12-12T01:45:38.712440Z",
+      "dest_path": "content/practice/leetcode/old/04/0477.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/old/04/0478.md": {
+      "source_hash": "sha256:64a93b1307d855582f425d911cb0f53ea36d084691396babf71de57045c93153",
+      "translated_at": "2026-12-12T01:47:07.112602Z",
+      "dest_path": "content/practice/leetcode/old/04/0478.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/old/04/0479.md": {
+      "source_hash": "sha256:b1c4974d9b8a821ae05be98a67a7995f23d1e58c8342c6a0b85414d6385385d4",
+      "translated_at": "2026-12-12T01:48:38.541265Z",
+      "dest_path": "content/practice/leetcode/old/04/0479.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/old/04/0480.md": {
+      "source_hash": "sha256:259bf168fd74b992e3231c5e53ac7ab840cd2232cd5e34627e964230468fa34f",
+      "translated_at": "2026-12-12T01:49:49.843462Z",
+      "dest_path": "content/practice/leetcode/old/04/0480.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/old/04/0481.md": {
+      "source_hash": "sha256:21a858a3161dcbd51dc5425a6b35b66eb07297a35f89b3ef5eeaac19088da0ad",
+      "translated_at": "2026-12-12T01:51:25.378397Z",
+      "dest_path": "content/practice/leetcode/old/04/0481.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/old/04/0482.md": {
+      "source_hash": "sha256:5d5de7dfc8a342beeaecb645ab417d998473da54ca115b580b98092d44a88216",
+      "translated_at": "2026-12-12T01:52:22.304418Z",
+      "dest_path": "content/practice/leetcode/old/04/0482.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/old/04/0483.md": {
+      "source_hash": "sha256:fc095bdad0c512a59d5e142e1a8e89fec41375e6bc875f563ea9bce86a524144",
+      "translated_at": "2026-12-12T01:54:13.513830Z",
+      "dest_path": "content/practice/leetcode/old/04/0483.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/old/04/0484.md": {
+      "source_hash": "sha256:2c4595d71cdb4121f4e134d2209d4e2b29b1b88de763263524e58f2b7db810ee",
+      "translated_at": "2026-12-12T01:55:44.325235Z",
+      "dest_path": "content/practice/leetcode/old/04/0484.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/old/04/0485.md": {
+      "source_hash": "sha256:7276dac3d49c2fac62082dc21ec2fbc079fa533ec25e0f2b4efa2bdd9befc71d",
+      "translated_at": "2026-12-12T01:56:45.664700Z",
+      "dest_path": "content/practice/leetcode/old/04/0485.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
