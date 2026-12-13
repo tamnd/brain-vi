@@ -1,66 +1,6 @@
 {
   "pending": [
     {
-      "source_path": "content/en/practice/maths/imo/1974/5.md",
-      "priority": 20,
-      "added_at": "2026-06-24T17:38:04.964008Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/imo/1974/6.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.277549Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/imo/1975/1.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.277615Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/imo/1975/2.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.277652Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/imo/1975/3.md",
-      "priority": 20,
-      "added_at": "2026-06-24T17:38:04.964209Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/imo/1975/4.md",
-      "priority": 20,
-      "added_at": "2026-06-24T17:38:04.964263Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/imo/1975/5.md",
-      "priority": 20,
-      "added_at": "2026-06-24T17:38:04.964314Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/imo/1975/6.md",
-      "priority": 20,
-      "added_at": "2026-06-24T17:38:04.964384Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/imo/1976/1.md",
-      "priority": 20,
-      "added_at": "2026-06-24T17:38:04.964458Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/imo/1976/2.md",
-      "priority": 20,
-      "added_at": "2026-06-24T17:38:04.964508Z",
-      "retries": 0
-    },
-    {
       "source_path": "content/en/practice/maths/imo/1976/3.md",
       "priority": 20,
       "added_at": "2026-06-24T17:38:04.964558Z",
