@@ -1,66 +1,6 @@
 {
   "pending": [
     {
-      "source_path": "content/en/practice/maths/kvant/355.md",
-      "priority": 20,
-      "added_at": "2026-06-02T18:17:27.538246Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/kvant/357.md",
-      "priority": 20,
-      "added_at": "2026-06-02T18:17:27.538281Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/kvant/358.md",
-      "priority": 20,
-      "added_at": "2026-06-02T18:17:27.538313Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/kvant/36.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.301198Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/kvant/360.md",
-      "priority": 20,
-      "added_at": "2026-06-08T18:01:00.000068Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/kvant/361.md",
-      "priority": 20,
-      "added_at": "2026-06-02T18:17:27.538357Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/kvant/362.md",
-      "priority": 20,
-      "added_at": "2026-06-02T18:17:27.538391Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/kvant/364.md",
-      "priority": 20,
-      "added_at": "2026-06-07T17:30:07.829453Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/kvant/365.md",
-      "priority": 20,
-      "added_at": "2026-06-02T18:17:27.538425Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/kvant/366.md",
-      "priority": 20,
-      "added_at": "2026-06-06T17:27:21.825020Z",
-      "retries": 0
-    },
-    {
       "source_path": "content/en/practice/maths/kvant/367.md",
       "priority": 20,
       "added_at": "2026-06-07T17:30:07.829543Z",
