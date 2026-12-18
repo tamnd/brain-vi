@@ -1,66 +1,6 @@
 {
   "pending": [
     {
-      "source_path": "content/en/practice/maths/kvant/995.md",
-      "priority": 20,
-      "added_at": "2026-06-03T18:28:24.370503Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/kvant/996.md",
-      "priority": 20,
-      "added_at": "2026-06-03T18:28:24.370551Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/kvant/997.md",
-      "priority": 20,
-      "added_at": "2026-06-03T18:28:24.370600Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/kvant/998.md",
-      "priority": 20,
-      "added_at": "2026-06-03T18:28:24.370645Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/kvant/999.md",
-      "priority": 20,
-      "added_at": "2026-06-03T18:28:24.370692Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/longlist/1966/BUL12.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.305339Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/longlist/1966/BUL21.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.305369Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/longlist/1966/BUL22.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.305401Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/longlist/1966/BUL23.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.305434Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/longlist/1966/BUL3.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.305465Z",
-      "retries": 0
-    },
-    {
       "source_path": "content/en/practice/maths/longlist/1966/BUL32.md",
       "priority": 20,
       "added_at": "2026-06-01T12:15:01.305497Z",
