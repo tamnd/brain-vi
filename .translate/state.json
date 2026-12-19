@@ -3,7 +3,7 @@
   "lang": "vi",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/vi/repo",
-  "last_run": "2026-12-19T20:36:15.110309Z",
+  "last_run": "2026-12-19T21:09:22.226079Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -295398,6 +295398,86 @@
       "source_hash": "sha256:53e59ae0f3651aa3367ad98df9c75b79940b027450e2bc647c8b73eebe01dc62",
       "translated_at": "2026-12-19T20:36:15.110284Z",
       "dest_path": "content/practice/maths/longlist/1983/GBR28.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1983/GBR29.md": {
+      "source_hash": "sha256:67b56bfe9057dc1d8ab7ffe6e24a6ff6b9294f0617fe119b971c739d1aacdc7a",
+      "translated_at": "2026-12-19T21:08:49.276913Z",
+      "dest_path": "content/practice/maths/longlist/1983/GBR29.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1983/GBR30.md": {
+      "source_hash": "sha256:1843937d7fad77d6e87ce7a718e1cd67519442f5ec3255e0a858f0710eb6197d",
+      "translated_at": "2026-12-19T21:08:52.569552Z",
+      "dest_path": "content/practice/maths/longlist/1983/GBR30.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1983/GBR32.md": {
+      "source_hash": "sha256:c32d7713bfa0a45e71c6a10b6f628bbda0eb3b3b06faba852ff614f1a2153799",
+      "translated_at": "2026-12-19T21:08:56.593162Z",
+      "dest_path": "content/practice/maths/longlist/1983/GBR32.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1983/GDR34.md": {
+      "source_hash": "sha256:24a38c6197bf35a27f584e56c7c655b9c445a7782a5dec7ccb88500b01fb200c",
+      "translated_at": "2026-12-19T21:09:00.618709Z",
+      "dest_path": "content/practice/maths/longlist/1983/GDR34.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1983/ISR36.md": {
+      "source_hash": "sha256:b0b09ed71082885ff75d9ee1f0d474acd0eb9bc07070172c0bbf8c2d53663f7f",
+      "translated_at": "2026-12-19T21:09:04.668824Z",
+      "dest_path": "content/practice/maths/longlist/1983/ISR36.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1983/ISR37.md": {
+      "source_hash": "sha256:95a16ed50bfb26ae1d90eb1aff5a46839e4aaf68ed8b874d2e2e9c18595faf57",
+      "translated_at": "2026-12-19T21:09:08.216839Z",
+      "dest_path": "content/practice/maths/longlist/1983/ISR37.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1983/KUW38.md": {
+      "source_hash": "sha256:676954cf918f94bc8ef8573fde7d131415dc1c22daa6a520e63ac1ad5c6f44f1",
+      "translated_at": "2026-12-19T21:09:11.994707Z",
+      "dest_path": "content/practice/maths/longlist/1983/KUW38.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1983/KUW39.md": {
+      "source_hash": "sha256:1259b5202e6224d4a9f95fae0f436e91c9cd53d16dabb512a9929392722dffcf",
+      "translated_at": "2026-12-19T21:09:14.627303Z",
+      "dest_path": "content/practice/maths/longlist/1983/KUW39.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1983/LUX40.md": {
+      "source_hash": "sha256:e359a1fb1d79a4c371c5c19370b2a130351bb88a546df4592685f1b8059d2833",
+      "translated_at": "2026-12-19T21:09:18.631132Z",
+      "dest_path": "content/practice/maths/longlist/1983/LUX40.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1983/LUX42.md": {
+      "source_hash": "sha256:b99229438174eb66694bd4830c9f1f43b6a18d9a079799b25d552014237a7563",
+      "translated_at": "2026-12-19T21:09:22.226054Z",
+      "dest_path": "content/practice/maths/longlist/1983/LUX42.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
