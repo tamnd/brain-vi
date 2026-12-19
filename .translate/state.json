@@ -3,7 +3,7 @@
   "lang": "vi",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/vi/repo",
-  "last_run": "2026-12-19T07:11:24.401911Z",
+  "last_run": "2026-12-19T07:36:35.793591Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -293238,6 +293238,86 @@
       "source_hash": "sha256:699274ee1fab2faef81ee51cf9058a02031b6adb505b598eeb767f0170eceeea",
       "translated_at": "2026-12-19T07:11:24.401880Z",
       "dest_path": "content/practice/maths/longlist/1972/USS45.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1972/USS46.md": {
+      "source_hash": "sha256:2cf97c3cd855529450a84e5547f27dea2ac2d487c884335d1285885fc364997d",
+      "translated_at": "2026-12-19T07:36:08.003034Z",
+      "dest_path": "content/practice/maths/longlist/1972/USS46.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1974/BUL2.md": {
+      "source_hash": "sha256:37bd5570244651b1225f520efbaa367c9ff91013bcb83702e87f4a8b01ff5117",
+      "translated_at": "2026-12-19T07:36:11.697561Z",
+      "dest_path": "content/practice/maths/longlist/1974/BUL2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1974/BUL3.md": {
+      "source_hash": "sha256:fdd16753eaa821f181ea092b67db52db6757da6695897c56b7497f03461c019b",
+      "translated_at": "2026-12-19T07:36:15.050379Z",
+      "dest_path": "content/practice/maths/longlist/1974/BUL3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1974/BUL4.md": {
+      "source_hash": "sha256:b3579eda1281c80ed61328108869b4fa7a296fe29ca943e1afb3b2db71fa4735",
+      "translated_at": "2026-12-19T07:36:17.949124Z",
+      "dest_path": "content/practice/maths/longlist/1974/BUL4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1974/BUL5.md": {
+      "source_hash": "sha256:fcad33fee82e316e288c54a836a849aa735058c00d2d18c83e6ca677af4bfec8",
+      "translated_at": "2026-12-19T07:36:20.745100Z",
+      "dest_path": "content/practice/maths/longlist/1974/BUL5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1974/CUB6.md": {
+      "source_hash": "sha256:1f3e3d6e4557c67f6919012e1697c55d5413057be673e7c18ceb26b7d893bc09",
+      "translated_at": "2026-12-19T07:36:23.451036Z",
+      "dest_path": "content/practice/maths/longlist/1974/CUB6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1974/CUB7.md": {
+      "source_hash": "sha256:269509eef89782fe5228c33e8666681149f3322ea937e0a566e16634824b7027",
+      "translated_at": "2026-12-19T07:36:25.509582Z",
+      "dest_path": "content/practice/maths/longlist/1974/CUB7.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1974/CZS10.md": {
+      "source_hash": "sha256:3b6477f73e74cfb8b25aaf1df9d65adb0fc4d94c69b64c6e1beb3e1b9d8d735a",
+      "translated_at": "2026-12-19T07:36:29.014325Z",
+      "dest_path": "content/practice/maths/longlist/1974/CZS10.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1974/CZS11.md": {
+      "source_hash": "sha256:2f8aadbec8b8b8c5790e2a87c1a1ff74cb29c4e08aa7aa8438850bd6760057f0",
+      "translated_at": "2026-12-19T07:36:32.575222Z",
+      "dest_path": "content/practice/maths/longlist/1974/CZS11.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1974/CZS12.md": {
+      "source_hash": "sha256:e84bc4e501ac58b0680d079a44909143d30113df7890bc48aa78df0450ec5fd7",
+      "translated_at": "2026-12-19T07:36:35.793563Z",
+      "dest_path": "content/practice/maths/longlist/1974/CZS12.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
