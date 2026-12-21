@@ -1,66 +1,6 @@
 {
   "pending": [
     {
-      "source_path": "content/en/practice/maths/shortlist/1991/25.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.354144Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/shortlist/1991/26.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.354175Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/shortlist/1991/27.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.354206Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/shortlist/1991/28.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.354236Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/shortlist/1991/29.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.354267Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/shortlist/1991/3.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.354298Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/shortlist/1991/30.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.354334Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/shortlist/1991/4.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.354364Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/shortlist/1991/5.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.354395Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/shortlist/1991/6.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:01.354426Z",
-      "retries": 0
-    },
-    {
       "source_path": "content/en/practice/maths/shortlist/1991/7.md",
       "priority": 20,
       "added_at": "2026-06-01T12:15:01.354456Z",
