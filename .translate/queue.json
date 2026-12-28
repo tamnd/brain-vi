@@ -1,66 +1,6 @@
 {
   "pending": [
     {
-      "source_path": "content/en/practice/maths/taocp/vol3/5.2.3/01.md",
-      "priority": 20,
-      "added_at": "2026-06-23T17:36:21.052694Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/taocp/vol3/5.2.3/02.md",
-      "priority": 20,
-      "added_at": "2026-06-23T17:36:21.052757Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/taocp/vol3/5.2.3/03.md",
-      "priority": 20,
-      "added_at": "2026-06-13T17:31:05.040808Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/taocp/vol3/5.2.3/04.md",
-      "priority": 20,
-      "added_at": "2026-06-23T17:36:21.052878Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/taocp/vol3/5.2.3/05.md",
-      "priority": 20,
-      "added_at": "2026-06-13T17:31:05.040845Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/taocp/vol3/5.2.3/06.md",
-      "priority": 20,
-      "added_at": "2026-06-13T17:31:05.040881Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/taocp/vol3/5.2.3/07.md",
-      "priority": 20,
-      "added_at": "2026-06-13T17:31:05.040917Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/taocp/vol3/5.2.3/08.md",
-      "priority": 20,
-      "added_at": "2026-06-13T17:31:05.040952Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/taocp/vol3/5.2.3/09.md",
-      "priority": 20,
-      "added_at": "2026-06-13T17:31:05.040986Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/practice/maths/taocp/vol3/5.2.3/10.md",
-      "priority": 20,
-      "added_at": "2026-06-13T17:31:05.041023Z",
-      "retries": 0
-    },
-    {
       "source_path": "content/en/practice/maths/taocp/vol3/5.2.3/11.md",
       "priority": 20,
       "added_at": "2026-06-13T17:31:05.041056Z",
